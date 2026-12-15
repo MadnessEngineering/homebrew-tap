@@ -1,6 +1,6 @@
 cask "tinker" do
-  version "0.2.2"
-  sha256 "c297bc27c4f3c8243e1402082b53b9439a5df4c7f4a7e91e91246161d635c290"
+  version "0.2.3"
+  sha256 "82f1002c8be6584e9760350806c15c94e8bfb329485c38e0d6f06fd93befc417"
 
   url "https://github.com/MadnessEngineering/Tinker/releases/download/v#{version}/Tinker-#{version}-darwin-arm64.zip"
   name "Tinker"
