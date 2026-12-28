@@ -1,6 +1,6 @@
 cask "tinker" do
-  version "0.2.3"
-  sha256 "82f1002c8be6584e9760350806c15c94e8bfb329485c38e0d6f06fd93befc417"
+  version "0.3.0"
+  sha256 "e826fd05744948733a489925e5253c46244531366d2bcfbda0e8171aca78a56c"
 
   url "https://github.com/MadnessEngineering/Tinker/releases/download/v#{version}/Tinker-#{version}-darwin-arm64.zip"
   name "Tinker"
@@ -41,7 +41,8 @@ cask "tinker" do
 
       xattr -dr com.apple.quarantine "#{appdir}/Tinker.app"
 
-    The app starts with its local API on (127.0.0.1:3003): `tinker ctl status`.
-    Shared displays and settings live in ~/.tinker.
+    The app starts with its local API on (127.0.0.1:3003), and `tinker ctl`
+    starts the app when a command needs it: `tinker ctl tab new URL`.
+    Cookie jars per tab, settings and shared displays live in ~/.tinker.
   EOS
 end
